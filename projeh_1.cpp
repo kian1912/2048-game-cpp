@@ -358,16 +358,8 @@ void showLoadingScreen()
 int main() //اصل برنامه
 {
     char command;
-/*     vector<vector<int>> test =
-    {
-        {2, 0, 0, 4},
-        {4, 1024, 1024, 4},
-        {0, 0, 8, 8},
-        {2, 0, 2, 0}
-    }; */
     vector<vector<int>> board;
     vector<vector<int>> lastmove;
-   // board = test;
   initializeboard(board);
   showLoadingScreen();
   while(gamerunnig)
